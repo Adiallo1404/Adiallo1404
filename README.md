@@ -200,5 +200,4 @@ I am open to full-time opportunities as a **Full Stack Software Developer**, con
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=120&section=footer"/>
 
-
 </div>
